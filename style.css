@@ -1,0 +1,534 @@
+/*==========================
+    ESTILOS GENERALES
+===========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/*==========================
+        HEADER
+===========================*/
+
+header{
+
+    background:#004aad;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    position:sticky;
+    top:0;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+
+    z-index:1000;
+
+}
+
+.logo h1{
+
+    font-size:32px;
+
+}
+
+.logo p{
+
+    font-size:14px;
+    color:#d9e8ff;
+
+}
+
+nav ul{
+
+    list-style:none;
+    display:flex;
+    align-items:center;
+
+}
+
+nav li{
+
+    margin-left:25px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#ff4444;
+
+}
+
+.activo{
+
+    color:#ff4444;
+
+}
+
+.btn-nav{
+
+    background:#e30613;
+    padding:10px 20px;
+    border-radius:25px;
+
+}
+
+.btn-nav:hover{
+
+    background:white;
+    color:#004aad;
+
+}
+
+/*==========================
+        HERO
+===========================*/
+
+.hero{
+
+    background:linear-gradient(135deg,#e5e8ec,#1b6cff);
+
+    color:white;
+
+    padding:90px 8%;
+
+    text-align:center;
+
+}
+
+.hero h2{
+
+    font-size:50px;
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    width:70%;
+    margin:auto;
+
+    font-size:20px;
+    line-height:35px;
+
+}
+
+.botones{
+
+    margin-top:40px;
+
+}
+
+.btn-rojo,
+.btn-azul{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    margin:10px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn-rojo{
+
+    background:#e30613;
+    color:white;
+
+}
+
+.btn-rojo:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.btn-azul{
+
+    background:white;
+    color:#004aad;
+
+}
+
+.btn-azul:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*==========================
+      ESTADISTICAS
+===========================*/
+
+.estadisticas{
+
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+
+    padding:70px 8%;
+
+    background:white;
+
+}
+
+.estadistica{
+
+    text-align:center;
+    margin:20px;
+
+}
+
+.estadistica h3{
+
+    font-size:45px;
+    color:#004aad;
+
+}
+
+.estadistica p{
+
+    font-size:18px;
+
+}
+
+/*==========================
+      TITULOS
+===========================*/
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#004aad;
+
+}
+
+/*==========================
+      CARDS
+===========================*/
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+    padding:50px 8%;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    color:#004aad;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    line-height:28px;
+
+}
+
+/*==========================
+      PAGINAS INTERNAS
+===========================*/
+
+.pagina{
+
+    padding:80px 8%;
+
+}
+
+.pagina h1{
+
+    text-align:center;
+
+    color:#004aad;
+
+    margin-bottom:40px;
+
+}
+
+.pagina p{
+
+    line-height:30px;
+
+    font-size:18px;
+
+}
+
+/*==========================
+      FORMULARIOS
+===========================*/
+
+form{
+
+    width:500px;
+
+    max-width:100%;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+label{
+
+    display:block;
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:8px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    resize:none;
+    height:140px;
+
+}
+
+button{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    background:#004aad;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#e30613;
+
+}
+
+/*==========================
+      LOGIN
+===========================*/
+
+.login{
+
+    width:420px;
+
+    max-width:95%;
+
+    margin:70px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+.login h1{
+
+    text-align:center;
+
+    color:#004aad;
+
+    margin-bottom:30px;
+
+}
+
+.login p{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+
+.login a{
+
+    color:#004aad;
+
+    text-decoration:none;
+
+}
+
+.login a:hover{
+
+    color:#e30613;
+
+}
+
+/*==========================
+        FOOTER
+===========================*/
+
+footer{
+
+    margin-top:60px;
+
+    background:#002b6b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+footer h2{
+
+    color:white;
+
+}
+
+footer hr{
+
+    margin:20px auto;
+
+    width:60%;
+
+    border:.5px solid rgba(255,255,255,.3);
+
+}
+
+/*==========================
+      RESPONSIVE
+===========================*/
+
+@media(max-width:900px){
+
+header{
+
+    flex-direction:column;
+
+}
+
+nav ul{
+
+    flex-direction:column;
+
+    margin-top:20px;
+
+}
+
+nav li{
+
+    margin:10px;
+
+}
+
+.hero h2{
+
+    font-size:35px;
+
+}
+
+.hero p{
+
+    width:100%;
+
+}
+
+.estadisticas{
+
+    flex-direction:column;
+
+}
+
+}
